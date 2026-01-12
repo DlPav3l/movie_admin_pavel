@@ -1,0 +1,5 @@
+# Optional (Apache): correct MIME types for HLS + VTT
+# Needs AllowOverride All in Apache config for this directory.
+AddType application/vnd.apple.mpegurl .m3u8
+AddType video/mp2t .ts
+AddType text/vtt .vtt
